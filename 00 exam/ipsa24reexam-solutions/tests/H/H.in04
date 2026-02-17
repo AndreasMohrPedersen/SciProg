@@ -1,0 +1,10 @@
+x = TextBlock('ooo\noXo\nooo')
+e = TextBlock('...\n...\n...')
+
+for _ in range(3):
+    x = (x | x) + (e | x)
+    e |= e
+    e += e
+    print(x)
+
+#eof

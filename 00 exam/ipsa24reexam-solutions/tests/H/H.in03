@@ -1,0 +1,3 @@
+print(TextBlock('X') | TextBlock('YZ') | TextBlock('W'))
+
+#eof

@@ -1,0 +1,8 @@
+@localmin(3)
+def f(n):
+    return (n - 3) ** 2 - 7 * n
+
+for x in range(-10, 20):
+    print(x, f(x))
+
+#eof

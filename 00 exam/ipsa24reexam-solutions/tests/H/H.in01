@@ -1,0 +1,9 @@
+x = TextBlock('AB')
+y = TextBlock('XY')
+
+z = x | y | x
+w = z + z
+
+print(w)
+
+#eof

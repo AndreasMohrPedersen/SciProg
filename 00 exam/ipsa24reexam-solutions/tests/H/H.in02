@@ -1,0 +1,3 @@
+print(TextBlock('ABCD') + TextBlock('----') + TextBlock('EFGH'))
+
+#eof

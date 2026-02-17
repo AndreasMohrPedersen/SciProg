@@ -1,0 +1,13 @@
+@localmin(3)
+@localmin(4)
+def f(n):
+    return (n - 2) ** 4
+
+@localmin(7)
+def g(n):
+    return (n - 2) ** 4
+
+for n in range(-20, 20):
+    print(n, f(n), g(n))
+
+#eof

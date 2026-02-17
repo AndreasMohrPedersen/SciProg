@@ -1,0 +1,15 @@
+def test(f):
+    try:
+        f()
+    except ValueError:
+        print('ValueError')
+
+
+test(lambda : print(TextBlock('X\nY')))
+test(lambda : print(TextBlock('X\nY\nZW')))
+test(lambda : print(TextBlock('ABC') + TextBlock('XYZ')))
+test(lambda : print(TextBlock('ABC') + TextBlock('X')))
+test(lambda : print(TextBlock('A\nB\nC') | TextBlock('X\nY\nZ')))
+test(lambda : print(TextBlock('X\nY\nZ') | TextBlock('A\nB')))
+
+#eof

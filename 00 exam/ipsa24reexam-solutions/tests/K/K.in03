@@ -1,0 +1,8 @@
+@localmin(2)
+def f(n):
+    return 100 // n if n > 0 else 0
+
+for x in range(15):
+    print(x, f(x))
+
+#eof
